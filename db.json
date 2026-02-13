@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "id": "1",
+      "name": "Guitar",
+      "description": "Item for playing music"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "id": "2",
+      "name": "Colored Pencil",
+      "description": "Item for drawing"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "id": "3",
+      "name": "Clay",
+      "description": "Item for sculpting"
+    }
+  ],
+  "users": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "id": "1",
+      "name": "David Smith",
+      "description": "The guitar plays great!",
+      "itemId": "1"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "id": "2",
+      "name": "Mary Art",
+      "description": "This clay is easy to work with.",
+      "itemId": "3"
+    }
+  ],
+  "collection": {
+    "@context": "https://schema.org/",
+    "@type": "Collection",
+    "name": "Paul Bancel's API",
+    "creator": "paulbancel",
+    "about": "A collection of items to make music and art",
+    "url": "https://www.jasonclark.info"
+  }
+}
